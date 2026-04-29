@@ -39,8 +39,8 @@ app.post('/create-checkout-session', async (req, res) => {
         },
         quantity: item.qty
       })),
-success_url: 'http://localhost:5174/order-success',
-      cancel_url: 'http://localhost:5174/cart'
+success_url: 'http://localhost:5173/order-success',
+      cancel_url: 'http://localhost:5173/cart'
     })
 
     res.json({ url: session.url })
